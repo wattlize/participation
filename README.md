@@ -25,4 +25,7 @@ Es gelten die [Beitragsregeln des DigitalPath-Projektlabors](https://github.com/
 
 ## Lizenz
 
-[MIT](LICENSE)
+- **Code:** [MIT](LICENSE), einschließlich der technischen HTML-Struktur und Styles. Bei Weitergabe von Kopien oder wesentlichen Teilen bleiben Copyright- und Lizenzhinweis erhalten. Bitte nach Möglichkeit auch den Herkunftsvermerk und den Quelllink beibehalten; das ist keine zusätzliche MIT-Bedingung.
+- **Eigene redaktionelle Texte und Diagramme der Projektwebsite:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ausgenommen sind gekennzeichnete Drittinhalte, Marken, Logos sowie Impressum und Datenschutzerklärung. Beiträge anderer und Dateien in `results/` werden durch den Hinweis nicht pauschal neu lizenziert.
+
+Quellenangabe für die Website-Inhalte: „[Titel] · Claudiu Dangulea / Wattlize · [wattlize.io](https://wattlize.io/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)“. Änderungen angeben. Maßgeblich für frühere Fassungen bleibt die Lizenz, unter der sie veröffentlicht wurden.
