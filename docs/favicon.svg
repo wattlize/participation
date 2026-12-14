@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Wattlize: W als Messkurve</title>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="#164d3d"/>
+  <path d="M12 21l8 24 12-22 12 22 8-24" fill="none" stroke="#f5f6ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="21" r="3.4" fill="#edc780"/>
+</svg>
