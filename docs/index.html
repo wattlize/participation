@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wattlize – Idee, Projektstand und nächste Schritte</title>
+<meta name="description" content="Wattlize untersucht, ob digitale Werkzeuge eine Aufgabe mit vertretbarem Aufwand wirksam lösen. Projektstand, Methode und nächste Schritte.">
+<style>
+:root{color-scheme:light;--ink:#172e29;--muted:#41554d;--paper:#f5f6ef;--white:#fff;--line:#c4cfc5;--green:#164d3d;--tint:#e1efe4;--amber:#f7ecd5;}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+.wrap{width:min(100% - 2rem,68rem);margin-inline:auto}a{color:var(--green);text-underline-offset:.2em}a:focus-visible{outline:3px solid #6b4000;outline-offset:4px}header{border-bottom:1px solid var(--line);background:var(--white)}.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1.5rem;padding-block:1rem}.brand{font-size:1.6rem;font-weight:800;letter-spacing:-.05em}nav{display:flex;gap:.7rem 1.2rem;flex-wrap:wrap}
+.hero{padding-block:clamp(2rem,8vw,6rem) 2rem}.eyebrow{font-size:.875rem;letter-spacing:.08em;text-transform:uppercase;font-weight:750;color:var(--green)}h1,h2,h3{line-height:1.13;letter-spacing:-.025em}h1{font-size:clamp(2.4rem,7vw,5.25rem);max-width:16ch;margin:.4rem 0 1rem}h2{font-size:clamp(1.7rem,4vw,2.7rem);margin:.4rem 0 1rem}h3{font-size:1.23rem;margin:.5rem 0}.lead{max-width:63ch;font-size:1.22rem}.tag{display:inline-block;background:var(--tint);padding:.25rem .7rem;border-radius:.35rem;font-weight:700}.subtle{color:var(--muted)}section{padding-block:2rem;border-top:1px solid var(--line);scroll-margin-top:1rem}p{margin:.5rem 0 1rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.tile,figure{background:var(--white);border:1px solid var(--line);border-radius:.7rem;padding:1.05rem;margin:0}.tile p:last-child{margin-bottom:0}
+.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin:1rem 0}.flow>li{position:relative;background:var(--tint);border-radius:.45rem;padding:.75rem;min-width:0}.flow>li:not(:last-child)::after{content:"→";position:absolute;left:100%;width:1.4rem;text-align:center;top:40%;font-weight:700}.flow b{display:block}.gate{background:var(--amber);border-left:4px solid #835b17;border-radius:.25rem;padding:.65rem .85rem}.gate p{margin:0}figcaption{font-weight:750;font-size:1.15rem}footer{border-top:1px solid var(--line);padding-block:1.25rem;color:var(--muted)}
+@media(max-width:46rem){.flow{grid-template-columns:1fr;gap:1.45rem}.flow>li:not(:last-child)::after{content:"↓";left:1rem;top:100%;height:1.45rem;line-height:1.45rem}}
+@media print{body{background:#fff;font-size:10pt}.hero{padding-block:1.2rem}section{padding-block:.8rem}h1{font-size:26pt}h2{font-size:18pt}nav{display:none}.tile,figure{break-inside:avoid}.wrap{width:100%}}
+
+.tech-stack{counter-reset:stage;list-style:none;padding:0;display:grid;gap:1.55rem;margin:1.15rem 0}.tech-stack>li{position:relative;background:var(--tint);border:1px solid var(--line);border-radius:.5rem;padding:.75rem 1rem .75rem 3.2rem}.tech-stack>li::before{counter-increment:stage;content:counter(stage);position:absolute;left:.75rem;top:.75rem;font-weight:800;background:var(--green);color:white;border-radius:50%;width:1.75rem;text-align:center}.tech-stack>li:not(:last-child)::after{content:"↓";position:absolute;top:100%;left:1.1rem;height:1.55rem;line-height:1.55rem;font-weight:750}.tech-stack h3{margin:.1rem 0 .35rem}.tech-stack p{margin:0}.branch{background:var(--paper)}.branch.warn{background:var(--amber)}.branch.block{background:#f5e1df}.checks{padding-left:1.3rem}.checks li{margin-block:.35rem}.example{margin-top:1rem}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><span class="brand">Wattlize</span><nav aria-label="Auf dieser Seite"><a href="#stand">Projektstand</a><a href="#methode">Methode</a><a href="#technik">Technik</a><a href="#aufbau">Was noch fehlt</a></nav></div></header>
+<main id="inhalt" class="wrap">
+<div class="hero">
+<p class="eyebrow">Projektüberblick • 14. Dezember 2026</p>
+<h1>Welches digitale Werkzeug reicht für die Aufgabe?</h1>
+<p class="lead">Wattlize untersucht, ob digitale Werkzeuge ein konkretes Ziel erreichen, welchen Aufwand sie verursachen und ob das Ergebnis den Menschen hilft, die damit arbeiten oder es erhalten. Die Leitidee: das einfachste Werkzeug wählen, das die Aufgabe zuverlässig löst.</p>
+<p class="tag">Spezifikation und Messmodell-Prototyp</p>
+</div>
+<section id="stand" aria-labelledby="stand-titel">
+<h2 id="stand-titel">Wo Wattlize heute steht</h2>
+<div class="grid">
+<article class="tile"><h3>Vorhanden</h3><p>Die Produktidee, das Daten- und Messmodell sowie Prüffälle sind beschrieben. Einzelne Regeln wurden als Prototyp mit Beispieldaten geprüft. Die offene Mitarbeit läuft über GitHub.</p></article>
+<article class="tile"><h3>Als Nächstes</h3><p>Einen Messfall festlegen, das kleine Datenschema und synthetische Testfälle zusammenführen, die Prüfregeln testen und die Ergebnisse verständlich darstellen.</p></article>
+<article class="tile"><h3>Noch nicht nachgewiesen</h3><p>Es gibt keine öffentlich nutzbare Anwendung und keine bestätigten Pilotresultate. Cloud-Anbindungen, Abrechnung und ein umfassendes Dashboard gehören zum größeren Zielbild und sind keine Voraussetzung für den ersten Test.</p></article>
+</div></section>
+<section id="methode" aria-labelledby="methode-titel">
+<h2 id="methode-titel">Wie eine Bewertung entstehen soll</h2>
+<p>Ein Beispiel: Ein Team prüft, ob ein automatisch erstellter Bericht dem Empfänger hilft, eine Abweichung zu erkennen. Eine kürzere Bearbeitungsdauer allein sagt darüber nichts aus.</p>
+<figure><figcaption>Vom konkreten Arbeitsfall zur begründeten Entscheidung</figcaption>
+<ol class="flow" role="list">
+<li><b>1. Aufgabe beschreiben</b>Wer braucht welches Ergebnis und wozu?</li>
+<li><b>2. Belege erfassen</b>Ergebnisqualität, Aufwand und Rückmeldung getrennt betrachten.</li>
+<li><b>3. Bewertbarkeit prüfen</b>Genügen die Belege? Fehlt eine kritische Voraussetzung?</li>
+<li><b>4. Ergebnis erklären</b>Bewertung, Unsicherheit und nächste Entscheidung nachvollziehbar zeigen.</li>
+</ol>
+<div class="gate"><p><strong>Wenn Belege fehlen oder eine Mindestbedingung nicht erfüllt ist:</strong> Unsicherheit oder Sperre sichtbar machen. Ein schnellerer Ablauf darf ein unbrauchbares Ergebnis nicht aufwiegen.</p></div>
+</figure>
+</section>
+
+<section id="technik" aria-labelledby="technik-titel">
+<p class="eyebrow">Technischer Soll-Ablauf • erster lauffähiger Test</p>
+<h2 id="technik-titel">Wie Wattlize technisch gedacht ist</h2>
+<p>Wattlize bewertet nicht ein Werkzeug pauschal, sondern <strong>ein Werkzeug für eine konkrete Aufgabe</strong>. Als erster Test reicht ein manuell erfasster oder importierter Beispieldatensatz. Ein einfaches, versioniertes Schema prüft die Eingaben, ein Regelmodul entscheidet über die Bewertbarkeit, und eine Ergebnisansicht zeigt Belege und Grenzen. Cloud-Konnektoren, KI und eine zentrale Datenbank sind für diesen ersten Test nicht nötig.</p>
+<figure>
+<figcaption>Systemdiagramm: von der Erfassung bis zur erklärbaren Ausgabe</figcaption>
+<ol class="tech-stack" role="list">
+<li><h3>Erfassen · Formular oder Beispieldatei</h3><p><strong>Minimum:</strong> Fall-ID, Aufgabe, Werkzeug, erwartetes Ergebnis mit Prüfkriterium und betroffene Rollen: Wer arbeitet damit, wer nutzt das Ergebnis?</p></li>
+<li><h3>Zuordnen · Datenmodell und Eingabeprüfung</h3><p><strong>Minimum je Beobachtung:</strong> Fall- und Beobachtungs-ID, Interaktion oder Ergebnis, Zeitpunkt oder Zeitraum, Messpunkt (was beobachtet wird) und Messstelle (woher die Beobachtung kommt).</p></li>
+<li><h3>Belegen · Messwert und fachlichen Nachweis verknüpfen</h3><p><strong>Minimum je Beleg:</strong> Beleg-ID und Bezug zur Beobachtung oder zum Ergebnis, Parameter, Wert oder Befund (Einheit bei Zahlen), prüfbare Quellenreferenz, Evidenzqualität und kurze Begründung. Rückmeldungen der anwendenden und der empfangenden Rolle getrennt führen. Fehlendes ausdrücklich markieren, nicht als Null erfassen.</p></li>
+<li><h3>Prüfen · Versioniertes Regelwerk mit Veto</h3><p><strong>Minimum je Prüfung:</strong> Regel-ID und Version, verwendete Belegreferenzen, Status, ausgelöstes Veto und Grund. Zuerst prüfen, ob eine Bewertung zulässig ist, erst danach einen Wert bilden. Ein kritischer Mangel kann nicht durch Zeitgewinn ausgeglichen werden.</p></li>
+<li><h3>Ausgeben · Ergebnisansicht für die Entscheidung</h3><p><strong>Minimum je Ergebnis:</strong> Fall-ID, Bewertungstyp, Prüfstatus, Parameter und Messstellen, Evidenzqualität, kurze Begründung und nächster Prüfschritt. Bewertung nur, soweit zulässig; Unsicherheit und Veto sichtbar anzeigen.</p></li>
+</ol>
+<div class="grid" aria-label="Drei mögliche Prüfergebnisse">
+<div class="tile branch"><h3>Bestanden · pass</h3><p>Belege reichen für diese Bewertung. Ergebnis und Begründung anzeigen.</p></div>
+<div class="tile branch warn"><h3>Eingeschränkt · warn</h3><p>Ein Teil ist belegbar. Nur diesen Teil mit Einschränkung anzeigen und den fehlenden Nachweis benennen.</p></div>
+<div class="tile branch block"><h3>Blockiert · block</h3><p>Belege fehlen grundlegend oder ein kritischer Mangel greift. Keinen Score anzeigen. Grund nennen und zur Nachprüfung zurückführen.</p></div>
+</div>
+</figure>
+<div class="tile example"><h3>Synthetischer Prüffall: Monatsbericht auswerten</h3><p>Das Ziel ist, dass die empfangende Rolle eine Abweichung im Monatsbericht korrekt erkennt. Der Export liefert die Bearbeitungsdauer; ein fachlicher Review prüft, ob der Bericht die richtige Abweichung zeigt. Fehlt bei ansonsten brauchbarem Bericht die Rückmeldung der empfangenden Rolle, bleibt die Aussage zur tatsächlichen Wirkung eingeschränkt. Zeigt der Bericht die falsche Abweichung, greift das Qualitätsveto, auch wenn er schneller erstellt wurde. Liegt nur ein Zeitstempel ohne Aufgabenkontext vor, ist keine Bewertung zulässig.</p></div>
+<p class="subtle">Für den ersten Test vorgeschlagen: Reibung im Ablauf, Qualität des Ergebnisses und Belastbarkeit der Belege getrennt ausweisen. Keine personenbezogene Leistungsmessung; nur synthetische oder ausdrücklich freigegebene, zweckgebundene Daten. Dieses Diagramm beschreibt den Zielablauf, keine bereits verfügbare Funktion.</p>
+</section>
+<section id="aufbau" aria-labelledby="aufbau-titel">
+<h2 id="aufbau-titel">Was noch zu entscheiden und zu erstellen ist</h2>
+<div class="grid">
+<article class="tile"><p class="eyebrow">Entwurf zur Abstimmung</p><h3>Mission</h3><p>Teams helfen, digitale Werkzeuge anhand konkreter Aufgaben und nachvollziehbarer Belege auszuwählen oder zu verbessern.</p></article>
+<article class="tile"><p class="eyebrow">Entwurf zur Abstimmung</p><h3>Vision</h3><p>Auch kleine Organisationen können entscheiden, welche Technik ihnen wirklich hilft, ohne mehr Daten oder Technik einzusetzen als nötig.</p></article>
+<article class="tile"><p class="eyebrow">Entscheidungen offen</p><h3>Strategie und Geschäftsmodell</h3><p>Erste Zielgruppe, zahlende Rolle, Pilotangebot und Erfolgskriterien festlegen. Erst einen überschaubaren Fall prüfen; danach entscheiden, ob weitere Anbindungen und ein wiederkehrendes Angebot sinnvoll sind.</p></article>
+<article class="tile"><p class="eyebrow">Zu beschreiben</p><h3>Unternehmensprozesse</h3><p>Wie Wattlize intern arbeitet: Verantwortung für Messmethodik, Datenschutz und Datenfreigabe, Qualitätssicherung, Releases und Support. Rollen, Freigaben und Nachweise definieren.</p></article>
+<article class="tile"><p class="eyebrow">Zu erproben</p><h3>Geschäftsprozesse</h3><p>Was ein Kunde erlebt: Anfrage → Auftrag und Messziel klären → Datenzugang freigeben → Ausgangslage messen → Alternativen prüfen → Ergebnis besprechen → Wirkung nachmessen. Übergaben und Abnahmekriterien festlegen.</p></article>
+<article class="tile"><p class="eyebrow">Zu bauen und zu testen</p><h3>Produkt und Pilot</h3><p>Schema, Testfälle, Prüfregeln und Ergebnisansicht zu einem lauffähigen Ablauf verbinden. Erst mit Beispieldaten prüfen, dann mit einem freigegebenen Pilotfall klären, was Wirkung und Aufwand tatsächlich zeigen.</p></article>
+</div>
+</section>
+<section aria-labelledby="mitmachen"><h2 id="mitmachen">Mitwirken</h2><p>Die <a href="https://github.com/wattlize/participation/issues">offenen Aufgaben auf GitHub</a> zeigen, wo Beiträge zu Datenmodell, Testfällen, Prüfregeln und Ergebnisansicht helfen. <a href="https://www.digitalpath.at/#wattlize">Wattlize im DigitalPath-Projektlabor</a>.</p></section>
+</main>
+<footer><div class="wrap">Wattlize • Projektstand 14. Dezember 2026. Beschreibungen geplanter Funktionen sind keine Produkt- oder Einsparzusagen.</div></footer>
+</body>
+</html>
